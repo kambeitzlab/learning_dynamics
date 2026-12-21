@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Manuscript drafts
+*manuscript*
+
+# User-level data: never commit
+raw/
+*.parquet
+yob_info*.csv
+*selected_windows*.csv
+*subject_task_difficulty*.csv
+predictors_df_*.csv
+windows_*.csv
+
+# Not included (see README)
+taskfeatures_neuronation_*.csv
+
+# Results, not included for now
+figures/
+output/

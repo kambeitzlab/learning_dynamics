@@ -1,0 +1,10 @@
+numpy
+pandas
+polars>=1.25
+pyarrow
+scipy
+statsmodels==0.14.6
+seaborn>=0.13
+matplotlib
+python-docx
+ppca-lab @ git+https://github.com/kambeitzlab/ppca-lab.git@0e8e92a2597e64ade7637d4b1897149d2697b550
